@@ -1,0 +1,33 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text To Speech</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <div id="one">
+        <p>Text To Speech <span>Converter</span></p>
+
+        <textarea id="content" placeholder="Write anything here..."></textarea>
+
+        <div class="choose">
+
+            <button onclick="voice()">Listen</button>
+
+            <button onclick="pauseSpeech()">Pause</button>
+
+            <button onclick="resumeSpeech()">Resume</button>
+
+            <button onclick="stopSpeech()">Stop</button>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+
+</body>
+
+</html>
